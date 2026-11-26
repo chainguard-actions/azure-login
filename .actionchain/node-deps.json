@@ -1,0 +1,27 @@
+{
+  "status": "unbundlable",
+  "entries": [
+    {
+      "path": "lib/main.js",
+      "status": "unbundlable",
+      "reason": "indirect-require: Indirect calls to \"require\" will not be bundled",
+      "warnings": [
+        "indirect-require: Indirect calls to \"require\" will not be bundled",
+        "require-resolve-not-external: \"esprima\" should be marked as external for use with \"require.resolve\"",
+        "require-resolve-not-external: \"../include/module.js\" should be marked as external for use with \"require.resolve\"",
+        "require-resolve-not-external: \"../include/action.js\" should be marked as external for use with \"require.resolve\""
+      ]
+    },
+    {
+      "path": "lib/cleanup.js",
+      "status": "unbundlable",
+      "reason": "indirect-require: Indirect calls to \"require\" will not be bundled",
+      "warnings": [
+        "indirect-require: Indirect calls to \"require\" will not be bundled",
+        "require-resolve-not-external: \"esprima\" should be marked as external for use with \"require.resolve\"",
+        "require-resolve-not-external: \"../include/module.js\" should be marked as external for use with \"require.resolve\"",
+        "require-resolve-not-external: \"../include/action.js\" should be marked as external for use with \"require.resolve\""
+      ]
+    }
+  ]
+}

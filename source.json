@@ -1,6 +1,16 @@
 {
-  "owner": "azure",
+  "owner": "Azure",
   "repo": "login",
-  "version": "",
-  "url": "https://github.com/azure/login"
+  "version": "v1.6.1",
+  "commit_sha": "cb79c773a3cfa27f31f25eb3f677781210c9ce3d",
+  "url": "https://github.com/Azure/login",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "node_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/node-artifacts/Azure/login/v1.6.1/sha256-80500ad99b836b31cba0c95527d03bcb4f19606a1c05ccf5fe48610f286f419c.tar.gz",
+    "sha256": "80500ad99b836b31cba0c95527d03bcb4f19606a1c05ccf5fe48610f286f419c",
+    "size_bytes": 1057380
+  }
 }
