@@ -15,6 +15,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v3.0.1 | [`v3.0.1`](https://github.com/chainguard-actions/azure-login/tree/v3.0.1) | [`f5d393a`](https://github.com/azure/login/commit/f5d393ae46f8fde4be8b75f32e3fc50e654ad0ca) | [`HARDENING.md`](https://github.com/chainguard-actions/azure-login/blob/v3.0.1/HARDENING.md) |
 | v3.0.2 | [`v3.0.2`](https://github.com/chainguard-actions/azure-login/tree/v3.0.2) | [`7ddb5af`](https://github.com/azure/login/commit/7ddb5af1ef8758cf1353cf3b42f940aee27ba21c) | [`HARDENING.md`](https://github.com/chainguard-actions/azure-login/blob/v3.0.2/HARDENING.md) |
 | v3.1.0 | [`v3.1.0`](https://github.com/chainguard-actions/azure-login/tree/v3.1.0) | [`a641126`](https://github.com/azure/login/commit/a641126d1b8aa4d1fa005f4f92df94a3a4c4c906) | [`HARDENING.md`](https://github.com/chainguard-actions/azure-login/blob/v3.1.0/HARDENING.md) |
+| v3.1.1 | [`v3.1.1`](https://github.com/chainguard-actions/azure-login/tree/v3.1.1) | [`dd104cc`](https://github.com/azure/login/commit/dd104cccd42cbd608de2c6d3d0c5822097a29b4e) | [`HARDENING.md`](https://github.com/chainguard-actions/azure-login/blob/v3.1.1/HARDENING.md) |
 
 ## Privacy
 
